@@ -1,4 +1,4 @@
-# Bradley Williams | Brad’s Ops
+# Bradley Williams
 
 [View my live portfolio](https://www.bradsops.com/)
 
